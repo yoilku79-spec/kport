@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "kport": {
+      "serverUrl": "https://kport.ai/mcp"
+    }
+  }
+}

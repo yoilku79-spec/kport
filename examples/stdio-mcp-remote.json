@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "kport": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://kport.ai/mcp"
+      ]
+    }
+  }
+}

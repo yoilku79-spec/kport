@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "kport": {
+      "type": "http",
+      "url": "https://kport.ai/mcp"
+    }
+  }
+}
