@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kport": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "kport-mcp"
+      ]
+    }
+  }
+}

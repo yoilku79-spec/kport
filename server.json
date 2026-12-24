@@ -3,7 +3,7 @@
   "name": "ai.kport/kport",
   "title": "KPort — Korea's port for AI agents",
   "description": "Korea portal for AI: 234 services; weather, buses, trains, clinics, EV chargers, homes, tax tools",
-  "version": "0.14.0",
+  "version": "3.70.0",
   "websiteUrl": "https://kport.ai",
   "remotes": [
     {

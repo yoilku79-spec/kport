@@ -1,0 +1,15 @@
+{
+  "name": "kport-mcp",
+  "version": "1.0.0",
+  "description": "KPort MCP server: 900+ Korea tools for AI agents — weather, transit, hospitals, real-estate prices, Korean salary/tax calculators, business-number check, romanization. No API key.",
+  "bin": { "kport-mcp": "bin/kport-mcp.js" },
+  "files": ["bin", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "korea", "korean", "ai-agent", "claude", "cursor", "llm-tools", "korean-tax", "romanization"],
+  "homepage": "https://kport.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/yoilku79-spec/kport.git", "directory": "packages/npm" },
+  "bugs": { "url": "https://github.com/yoilku79-spec/kport/issues" },
+  "author": "KPort <hello@kport.ai>",
+  "license": "MIT",
+  "mcpName": "ai.kport/kport"
+}

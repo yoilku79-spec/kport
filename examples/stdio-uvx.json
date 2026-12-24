@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kport": {
+      "command": "uvx",
+      "args": [
+        "kport-mcp"
+      ]
+    }
+  }
+}

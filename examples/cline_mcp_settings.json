@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kport": {
+      "type": "streamableHttp",
+      "url": "https://kport.ai/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

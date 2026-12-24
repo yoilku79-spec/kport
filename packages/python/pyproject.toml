@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kport-mcp"
+version = "1.0.0"
+description = "KPort MCP server: 900+ Korea tools for AI agents — weather, transit, hospitals, real-estate prices, Korean salary/tax calculators, business-number check, romanization. No API key."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "KPort", email = "hello@kport.ai" }]
+keywords = ["mcp", "model-context-protocol", "korea", "korean", "ai-agent", "claude", "llm-tools", "korean-tax", "korean-weather", "romanization"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Natural Language :: Korean",
+  "Natural Language :: English",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://kport.ai"
+Documentation = "https://kport.ai/skill.md"
+Repository = "https://github.com/yoilku79-spec/kport"
+
+[project.scripts]
+kport-mcp = "kport_mcp:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
