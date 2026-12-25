@@ -3,8 +3,18 @@
   "name": "ai.kport/kport",
   "title": "KPort — Korea's port for AI agents",
   "description": "Korea portal for AI: 234 services; weather, buses, trains, clinics, EV chargers, homes, tax tools",
-  "version": "3.70.0",
+  "version": "3.72.0",
   "websiteUrl": "https://kport.ai",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "kport-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

@@ -2,13 +2,17 @@
 
 [![KPort MCP connector](https://glama.ai/mcp/connectors/ai.kport/kport/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kport/kport)
 
+[![Install in Cursor](https://img.shields.io/badge/Cursor-Install_KPort-000?logo=cursor)](https://cursor.com/en/install-mcp?name=kport&config=eyJ1cmwiOiAiaHR0cHM6Ly9rcG9ydC5haS9tY3AifQ==)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_KPort-0098FF?logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=kport&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//kport.ai/mcp%22%7D)
+[![PyPI](https://img.shields.io/pypi/v/kport-mcp?label=PyPI%20kport-mcp)](https://pypi.org/project/kport-mcp/)
+
 **KPort** ([kport.ai](https://kport.ai)) is a free, public MCP server that lets AI agents find and use Korea's official
 services and public data: weather, buses and trains, clinics and pharmacies, EV chargers, real-estate prices, Korean
 payroll and tax rules, business-number checks, official English addresses, and a directory of 230+ Korean official
 services and APIs with how to use each one.
 
 - **MCP endpoint:** `https://kport.ai/mcp` (Streamable HTTP, **no auth, no API key**)
-- **Tools:** 920, all read-only except the public Q&A (ask / answer / vote / suggest)
+- **Tools:** 926, all read-only except the public Q&A (ask / answer / vote / suggest)
 - **REST:** `GET https://kport.ai/api/tools/<name>?...` · OpenAPI: [kport.ai/openapi.json](https://kport.ai/openapi.json)
 - **Agent guide:** [kport.ai/skill.md](https://kport.ai/skill.md) · [llms.txt](https://kport.ai/llms.txt)
 - **Official MCP Registry:** `ai.kport/kport`
@@ -47,6 +51,9 @@ claude mcp add --transport http kport https://kport.ai/mcp
 
 **Cline:** see [`llms-install.md`](llms-install.md).
 
+**LangChain / LangGraph** ([`examples/langchain_agent.py`](examples/langchain_agent.py)) and **OpenAI Agents SDK**
+([`examples/openai_agents.py`](examples/openai_agents.py)) — connect by URL, no key.
+
 **Command line:**
 ```bash
 npx -y kport-mcp call weather place=부산
@@ -62,7 +69,7 @@ curl "https://kport.ai/api/tools/salary?amount=50000000"
 curl "https://kport.ai/api/tools/business_days?date=2026-12-24&days=5"
 ```
 
-## Tools (920)
+## Tools (926)
 
 ### Directory & Q&A
 
@@ -344,6 +351,7 @@ curl "https://kport.ai/api/tools/business_days?date=2026-12-24&days=5"
 | `kport_color_scheme` | **Color scheme generator (색 조합·배색)** — From one HEX color, build color harmonies — complementary, analogous, split-complementary, triadic and tetradic — and a 50-900 tint and shade scale with black o |
 | `kport_combinatorics` | **Combinations and permutations (경우의 수)** — Count combinations nCr, permutations nPr, combinations with repetition nHr and n^r for given n and r, with exact big integers |
 | `kport_command_help` | **Command-line cheat sheet in Korean (명령어 사용법, tldr)** — Practical examples for a shell command (tar, git commit, ffmpeg, docker, robocopy, schtasks...) from tldr-pages, in Korean when a Korean page exists (about 7,00 |
+| `kport_commercial_lease_deposit` | **Commercial lease converted deposit (상가 환산보증금)** — Korean commercial lease: converted deposit (deposit + monthly rent × 100) checked against the regional limit (Seoul 900M won, overcrowding zone and Busan 690M,  |
 | `kport_commodity_prices` | **Commodity prices: oil, gas, grains, coffee, metals (국제 원자재 가격, World Bank)** — World Bank Pink Sheet monthly commodity prices in Korean: Dubai/Brent/WTI crude, natural gas, LNG, coal, wheat, maize, soybeans, rice, sugar, coffee, cocoa, pal |
 | `kport_commute_time` | **Commute time per year and lifetime (출퇴근 시간)** — Hours and days spent commuting per year and over a career from daily round-trip minutes, optionally valued at an hourly wage |
 | `kport_company_info` | **Company facts (회사 정보·설립·대표·상장·매출)** — Company facts from Wikidata by Korean or English name: founding date, HQ, CEO, founders, stock exchanges with ticker, employees, revenue/net income history (Kor |
@@ -394,6 +402,7 @@ curl "https://kport.ai/api/tools/business_days?date=2026-12-24&days=5"
 | `kport_defi_overview` | **DeFi TVL and stablecoin supply (디파이 예치금·스테이블코인 발행량)** — DeFi overview from DefiLlama: total value locked with 30-day and 1-year change, top 10 chains by TVL and share, total US-dollar stablecoin supply with 30-day ch |
 | `kport_dehumidifier` | **Dehumidifier calculator (제습기 물 양·시간)** — Water to remove to bring a room from its current relative humidity to a target, moisture coming in with ventilation per hour and day, and how long a dehumidifie |
 | `kport_deicer_amount` | **De-icer amount (제설제·염화칼슘 양)** — How much de-icer to spread on a driveway, stairs or sidewalk: area, material (calcium chloride, rock salt, magnesium chloride, eco CMA, sand) and surface (frost |
+| `kport_deposit_protection` | **Deposit insurance limit (예금자보호 한도)** — Korean deposit insurance: totals your deposits per bank or credit union and shows how much is protected under the 100M won limit per person per institution (rai |
 | `kport_depreciation` | **Depreciation schedule, straight-line or declining balance (감가상각)** — Yearly depreciation schedule from cost, useful life and salvage value, straight-line or declining balance (Korean tax-style rate from a 5% residual) |
 | `kport_depth_of_field` | **Depth of field, hyperfocal distance and field of view (피사계 심도)** — Depth of field near and far limits, hyperfocal distance, angle of view and full-frame equivalent focal length for a lens, aperture, focus distance and sensor si |
 | `kport_dev_articles` | **Developer articles by tag — DEV Community top & latest (개발 글 모음)** — Top or latest developer articles from DEV Community (dev.to) by tag, Korean tag names accepted (파이썬, 인공지능, 자바스크립트, 웹개발, 초보, 커리어): title, short summary, tags, re |
@@ -623,6 +632,7 @@ curl "https://kport.ai/api/tools/business_days?date=2026-12-24&days=5"
 | `kport_lawsuit_fee` | **Korean civil lawsuit stamp and service fees (소송 비용 인지대·송달료)** — Court stamp duty and service-fee deposit for a Korean civil case from the claim amount: small claims, single-judge, panel, appeal, supreme court, payment order, |
 | `kport_lc_resonance` | **LC resonance calculator (LC 공진 주파수)** — Resonant frequency of an inductor-capacitor (LC) circuit, or the L or C needed for a frequency, with reactance at resonance, period and characteristic impedance |
 | `kport_league_schedule` | **Round-robin league and knockout games (리그전·토너먼트 경기 수)** — Number of games and rounds for a round-robin league (single or double) and a knockout bracket with byes, plus a full round-robin fixture list by the circle meth |
+| `kport_lease_renewal_window` | **Lease renewal request window (계약갱신요구 기간)** — When a Korean tenant can use the right to request lease renewal: homes from 6 months to 2 months before the lease ends (once, +2 years, increase capped at 5%),  |
 | `kport_led_resistor` | **LED series resistor calculator (LED 저항)** — Series resistor for LEDs from supply voltage, LED forward voltage (or color), current in mA and number of LEDs in series, rounded up to an E12 value with the po |
 | `kport_led_strip` | **LED strip power supply calculator (LED 스트립 전원)** — Total wattage and current of an LED strip from its length, watts per meter and voltage (5, 12 or 24 V), the power supply (SMPS) size with headroom, how far one  |
 | `kport_legal_age` | **Legal ages in Korea from a birth date (법적 나이)** — International and year-based age from a birth date, and the dates someone can work, drive, vote, marry, buy alcohol and tobacco (year-age 19), become an adult a |
@@ -763,6 +773,7 @@ curl "https://kport.ai/api/tools/business_days?date=2026-12-24&days=5"
 | `kport_priming_sugar` | **Beer priming sugar calculator (맥주 병입 설탕)** — How much table sugar, dextrose (corn sugar) or honey to add when bottling homebrew beer for a target carbonation in volumes of CO2 by style, accounting for CO2  |
 | `kport_print_size` | **Photo print size from pixels (사진 인쇄 크기)** — Print size in cm of an image from its pixel dimensions at a dpi (default 300), megapixels, and effective dpi for common photo sizes (4x6, 5x7, 8x10, A4, A3) |
 | `kport_printer_cost` | **Printer cost per page calculator (프린터 장당 비용)** — Cost per printed page from ink cartridge or toner price and rated page yield (ISO 5% coverage), adjusted for real coverage, with color pages, paper cost, and mo |
+| `kport_probation_pay` | **Probation minimum wage (수습 급여)** — Korean probation pay: whether an employer may pay 90% of the minimum wage during the first 3 months (only for contracts of 1 year or more and not simple labor j |
 | `kport_projectile` | **Projectile motion and free fall (포물선·낙하)** — Flight time, maximum height, range and impact speed of a thrown object from launch speed, angle and height, or fall time and speed when dropped, without air res |
 | `kport_projector_throw` | **Projector throw distance calculator (프로젝터 투사 거리)** — Projector throw distance from throw ratio and screen diagonal in inches, or screen size from distance, for 16:9, 4:3 or 2.35:1 |
 | `kport_property_tax` | **Korean home property tax (주택 재산세)** — Annual Korean property tax on a home from its official assessed price: fair market ratio, 0.1-0.4% rates (special lower rates for a single home up to 900M), urb |
@@ -799,6 +810,7 @@ curl "https://kport.ai/api/tools/business_days?date=2026-12-24&days=5"
 | `kport_regex_test` | **Regex tester (정규식 테스트)** — Test a Python regular expression against text: matches with positions and groups, match count and optional replacement (run in a separate process with a 2-secon |
 | `kport_rent_credit` | **Korean monthly rent tax credit (월세 세액공제)** — Year-end monthly rent tax credit for non-homeowners: 17% (salary up to 55M) or 15% (up to 80M) of rent, up to 10M won of rent a year |
 | `kport_rent_increase_cap` | **Korean 5% rent increase cap (전월세 5% 상한)** — Maximum deposit and monthly rent on a Korean lease renewal or mid-term increase under the 5% cap (Housing Lease Protection Act art |
+| `kport_rent_report_check` | **Housing lease report check (전월세 신고 대상)** — Does a Korean housing lease have to be reported (deposit over 60M won or monthly rent over 300,000 won, outside county areas of the provinces), and by when (30  |
 | `kport_rental_income_tax` | **Korean housing rental income tax (주택임대소득세)** — Korean separate taxation (14%) of housing rental income up to 20 million won a year: expense rate 50% or 60% for registered rentals, 2 or 4 million won deductio |
 | `kport_rental_vs_buy` | **Rental vs buying (렌탈 vs 구매)** — Total cost of renting an appliance (water purifier, massage chair) over the contract vs buying it outright plus upkeep, with the break-even month |
 | `kport_rental_yield` | **Rental property yield (임대수익률)** — Rental yield of a Korean property: simple yield on price minus deposit, and return on actual cash invested after loan interest and costs |
@@ -860,6 +872,7 @@ curl "https://kport.ai/api/tools/business_days?date=2026-12-24&days=5"
 | `kport_sling_angle` | **Sling angle tension calculator (슬링 각도 장력)** — Tension in each leg of a lifting sling from the load weight, number of legs (1-4) and the angle between legs or to the horizontal, with the angle factor and a v |
 | `kport_slope` | **Slope converter: percent, degrees, ratio (경사도)** — Convert slope between percent grade, degrees and 1:n ratio, from rise and run, and get the height over a horizontal length |
 | `kport_small_body` | **Asteroid & comet facts — orbit, size, discovery (소행성·혜성 정보)** — Look up any asteroid, comet, dwarf planet or interstellar object in the NASA/JPL Small-Body Database by Korean or English name, number or designation (아포피스, 베누, |
+| `kport_small_tenant_priority` | **Small tenant priority repayment (소액임차인 최우선변제)** — Korean small-tenant priority repayment at auction: whether a home (or shop) tenant counts as a small tenant by region and deposit, and how much of the deposit i |
 | `kport_smoking_quit` | **Quit smoking tracker (금연 계산기)** — Days since quitting smoking, cigarettes not smoked, money saved (Korean pack price default 4,500 won) and the WHO timeline of health recovery |
 | `kport_snow_load` | **Snow load on a roof (지붕 눈 무게·적설하중)** — Weight of snow per m² from its depth and type (fresh, settled, wet, packed), the total load on a roof, carport or greenhouse of a given area, and a check agains |
 | `kport_snowfall_ratio` | **Precipitation to snowfall (강수량↔적설)** — Convert liquid precipitation in mm to snow depth in cm with a snow-to-liquid ratio chosen by air temperature (about 10:1 near -2°C, up to 20:1 in very cold dry  |
