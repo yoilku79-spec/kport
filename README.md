@@ -1,5 +1,7 @@
 # KPort — Korea's port for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yoilku79-spec-kport-b975e441/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yoilku79-spec-kport-b975e441)
+
 [![KPort MCP connector](https://glama.ai/mcp/connectors/ai.kport/kport/badges/score.svg)](https://glama.ai/mcp/connectors/ai.kport/kport)
 
 [![Install in Cursor](https://img.shields.io/badge/Cursor-Install_KPort-000?logo=cursor)](https://cursor.com/en/install-mcp?name=kport&config=eyJ1cmwiOiAiaHR0cHM6Ly9rcG9ydC5haS9tY3AifQ==)
